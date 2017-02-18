@@ -1,8 +1,9 @@
 Welcome to the hello-world wiki!
 
-So far
-There is only a **hello world!**
+So far,<br/>
+There is only a **hello world!**</br>
 
-* Sick!
-* Sweet!
-> ...._Sicksweet!_  
+Sick!<br/>
+Sweet!<br/>
+  
+**...._Sicksweet!_**
